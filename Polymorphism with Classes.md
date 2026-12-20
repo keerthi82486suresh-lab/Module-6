@@ -26,7 +26,31 @@ To create two specific classes — `Beans` and `Mango`. Then, create a **generic
 ---
 
 ## 💻 Program
+class Beans:
+    def type(self):
+        print("Vegetable")
+    def color(self):
+        print("Green")
+
+class Mango:
+    def type(self):
+        print("Fruit")
+    def color(self):
+        print("Yellow")
+
+def func(obj):
+    obj.type()
+    obj.color()
+
+obj_beans = Beans()
+obj_mango = Mango()
+
+func(obj_beans)
+func(obj_mango)
 
 ## Output
+<img width="1056" height="605" alt="WhatsApp Image 2026-12-20 at 6 08 22 PM" src="https://github.com/user-attachments/assets/3de69d6a-563c-49b4-baf5-a67039669774" />
 
 ## Result
+The program executed successfully and produced the required output.
+
